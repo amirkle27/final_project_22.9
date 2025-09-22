@@ -1,0 +1,101 @@
+2025-09-01 14:02:21,274 | INFO | ml_server | Server starting up
+2025-09-01 14:03:20,727 | INFO | ml_server | Server starting up
+2025-09-01 14:04:00,362 | INFO | ml_server | Server starting up
+2025-09-01 14:04:46,596 | INFO | ml_server | Server starting up
+2025-09-01 14:04:55,506 | INFO | ml_server | Server starting up
+2025-09-01 14:05:43,646 | INFO | ml_server | Server starting up
+2025-09-01 14:05:50,129 | INFO | ml_server | Server starting up
+2025-09-01 14:06:18,390 | INFO | ml_server | Server starting up
+2025-09-01 14:07:51,901 | INFO | ml_server | Server starting up
+2025-09-01 14:08:16,990 | INFO | ml_server | Server starting up
+2025-09-01 14:09:01,910 | INFO | ml_server | Server starting up
+2025-09-01 14:09:56,851 | INFO | ml_server | Server starting up
+2025-09-01 14:10:03,292 | INFO | ml_server | Server starting up
+2025-09-01 14:13:50,569 | INFO | ml_server | Server starting up
+2025-09-01 14:14:14,285 | INFO | ml_server | Server starting up
+2025-09-01 14:15:05,893 | INFO | ml_server | Server starting up
+2025-09-01 14:16:00,372 | INFO | ml_server | Server starting up
+2025-09-01 14:16:24,274 | INFO | ml_server | Server starting up
+2025-09-01 14:21:39,523 | INFO | ml_server | Server starting up
+2025-09-19 09:12:19,226 | INFO | ml_server | Server starting up
+2025-09-19 09:15:45,322 | INFO | ml_server | User 'testuser' registered
+2025-09-19 09:17:06,120 | INFO | ml_server | User 'testuser' logged in
+2025-09-19 09:30:59,286 | INFO | ml_server | User 'testuser' logged in
+2025-09-19 10:13:13,714 | INFO | ml_server | Server starting up
+2025-09-19 10:16:54,687 | INFO | ml_server | Server starting up
+2025-09-19 10:19:15,610 | INFO | ml_server | Server starting up
+2025-09-19 10:19:46,712 | INFO | ml_server | Server starting up
+2025-09-19 10:21:07,235 | INFO | ml_server | Server starting up
+2025-09-19 10:21:35,331 | INFO | ml_server | Server starting up
+2025-09-19 10:22:25,478 | INFO | ml_server | Server starting up
+2025-09-19 10:22:58,486 | INFO | ml_server | Server starting up
+2025-09-19 10:26:42,441 | INFO | ml_server | Server starting up
+2025-09-19 10:26:59,705 | INFO | ml_server | Server starting up
+2025-09-19 10:26:59,719 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /ping, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-19 10:27:11,135 | INFO | ml_server | Server starting up
+2025-09-19 10:27:11,151 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /ping, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-19 10:28:29,470 | INFO | ml_server | Server starting up
+2025-09-19 10:28:29,486 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /ping, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-19 10:29:43,594 | INFO | ml_server | Server starting up
+2025-09-19 10:29:43,610 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-19 10:30:36,705 | INFO | ml_server | User 'amirkle' registered
+2025-09-22 13:39:13,561 | INFO | ml_server | Server starting up
+2025-09-22 13:39:13,576 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 13:40:11,203 | INFO | ml_server | User 'amirkle1' registered
+2025-09-22 13:40:43,823 | INFO | ml_server | User 'amirkle1' logged in
+2025-09-22 13:41:51,140 | INFO | ml_server | User 'amirkle1' logged in
+2025-09-22 13:52:16,717 | INFO | ml_server | User 'amir' registered
+2025-09-22 13:53:29,266 | INFO | ml_server | User 'amir' logged in
+2025-09-22 14:42:05,715 | INFO | ml_server | Server starting up
+2025-09-22 14:42:05,741 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 14:43:20,970 | INFO | ml_server | Server starting up
+2025-09-22 14:43:20,990 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 14:51:00,583 | INFO | ml_server | Server starting up
+2025-09-22 14:51:00,598 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 14:51:56,234 | INFO | ml_server | User 'try' registered
+2025-09-22 15:03:51,418 | INFO | ml_server | Server starting up
+2025-09-22 15:03:51,432 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:11:40,898 | INFO | ml_server | Server starting up
+2025-09-22 15:11:40,908 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:17:26,307 | INFO | ml_server | Server starting up
+2025-09-22 15:17:26,319 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:19:12,397 | INFO | ml_server | Server starting up
+2025-09-22 15:19:12,416 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:22:09,586 | ERROR | ml_server | JWT decode failed: DecodeError('Not enough segments')
+2025-09-22 15:22:09,586 | ERROR | ml_server | JWT decode failed: DecodeError('Not enough segments')
+2025-09-22 15:22:12,316 | ERROR | ml_server | JWT decode failed: DecodeError('Not enough segments')
+2025-09-22 15:22:53,336 | ERROR | ml_server | JWT decode failed: ImmatureSignatureError('The token is not yet valid (iat)')
+2025-09-22 15:25:36,326 | INFO | ml_server | Server starting up
+2025-09-22 15:25:36,346 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:26:04,418 | INFO | ml_server | Server starting up
+2025-09-22 15:26:04,441 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:26:38,486 | ERROR | ml_server | JWT decode failed: ImmatureSignatureError('The token is not yet valid (iat)')
+2025-09-22 15:28:20,152 | INFO | ml_server | Server starting up
+2025-09-22 15:28:20,171 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:28:36,715 | INFO | ml_server | Server starting up
+2025-09-22 15:28:36,735 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:29:18,322 | INFO | ml_server | Server starting up
+2025-09-22 15:29:18,340 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:29:56,975 | INFO | ml_server | User 'amir' listed models
+2025-09-22 15:32:49,732 | INFO | ml_server | User 'amir' listed models
+2025-09-22 15:33:44,331 | INFO | ml_server | User 'amir' listed models
+2025-09-22 15:33:46,713 | INFO | ml_server | User 'amir' listed models
+2025-09-22 15:37:41,163 | INFO | ml_server | Server starting up
+2025-09-22 15:37:41,188 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:37:59,192 | INFO | ml_server | Server starting up
+2025-09-22 15:37:59,212 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:39:23,550 | INFO | ml_server | Server starting up
+2025-09-22 15:39:23,568 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 15:42:53,948 | INFO | ml_server | User 'amir' listed models
+2025-09-22 15:53:53,532 | INFO | ml_server | User 'amir' listed models
+2025-09-22 16:00:29,827 | INFO | ml_server | User 'amir' trained model='logreg' label='size' features=['weight', 'age', 'height']
+2025-09-22 16:03:04,258 | INFO | ml_server | User 'amir' listed models
+2025-09-22 16:24:06,672 | INFO | ml_server | Server starting up
+2025-09-22 16:24:06,692 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 16:24:32,902 | INFO | ml_server | Server starting up
+2025-09-22 16:24:32,922 | INFO | ml_server | ROUTES at startup: /openapi.json, /docs, /docs/oauth2-redirect, /redoc, /token, /health, /signup, /login, /predict/classification, /predict/regression, /train, /models, /predict/by_id/{model_id}, /remove_user, /tokens/{username}, /add_tokens, /predict/{model_name}
+2025-09-22 16:25:45,408 | INFO | ml_server | User 'amir' trained model='logreg' label='size' features=['weight', 'age', 'height']
+2025-09-22 16:26:02,247 | INFO | ml_server | User 'amir' listed models
+2025-09-22 16:31:33,971 | INFO | ml_server | User 'amir' added 100 tokens (new total: 100)
+2025-09-22 16:36:30,703 | INFO | ml_server | User 'amir' trained model='linear' label='final_grade' features=['study_hours_per_week', 'sleep_hours_per_day', 'attendance_percentage', 'assignments_completed', 'participation_level_Low', 'participation_level_Medium', 'internet_access_Yes', 'parental_education_High_School', 'parental_education_Masters', 'parental_education_PhD', 'extracurricular_Yes', 'part_time_job_Yes']
+2025-09-22 16:36:50,740 | INFO | ml_server | User 'amir' listed models
